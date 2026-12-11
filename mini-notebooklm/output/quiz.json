@@ -27,7 +27,7 @@
       "S18",
       "S19"
     ],
-    "generated_at": "2026-12-11 11:28"
+    "generated_at": "2026-12-11 13:39"
   },
   "title": "Money Market vs Capital Market Instruments",
   "audience": "Adult beginners taking an introductory finance course",
@@ -54,7 +54,7 @@
         "A": "They have maturities longer than one year",
         "B": "They are issued by corporations",
         "C": "They are default-risk free",
-        "D": "They are not exempt from state and local taxes"
+        "D": "They are not exempt from state and local income taxes"
       },
       "answer": "C",
       "explanation": "T-bills are default-risk free, making them a low-risk investment.",
@@ -72,7 +72,7 @@
         "D": "Stocks"
       },
       "answer": "B",
-      "explanation": "Commercial paper is a short-term, unsecured debt security issued by corporations and financial institutions, making it a money market instrument.",
+      "explanation": "Commercial paper is a short-term, unsecured debt security issued by corporations, fitting the criteria of a money market instrument.",
       "source_section": "S7",
       "evidence_quote": "Commercial paper (CP) is a short-term, unsecured debt security issued by corporations and financial institutions to meet short-term financing needs.",
       "evidence_verified": true
@@ -82,7 +82,7 @@
       "question": "What distinguishes negotiable certificates of deposit (NCDs) from regular CDs?",
       "options": {
         "A": "NCDs have lower minimum amounts",
-        "B": "NCDs are insured by the government",
+        "B": "NCDs are insured by the FDIC",
         "C": "NCDs have a robust secondary market",
         "D": "NCDs have shorter maturities"
       },
@@ -102,7 +102,7 @@
         "D": "Federal funds"
       },
       "answer": "C",
-      "explanation": "Treasury notes are long-term debt instruments with maturities of 2 to 10 years, making them a capital market instrument.",
+      "explanation": "Treasury notes are long-term debt instruments, making them a capital market instrument.",
       "source_section": "S14",
       "evidence_quote": "Treasury notes are US government debt instruments with maturities of 2 to 10 years.",
       "evidence_verified": true
@@ -124,32 +124,32 @@
     },
     {
       "id": 7,
-      "question": "Which of the following is a characteristic of stocks compared to bonds?",
+      "question": "Which statement best describes the difference between stocks and bonds?",
       "options": {
-        "A": "Stocks have more certain cash flows",
-        "B": "Stocks are easier to price",
-        "C": "Stocks represent ownership in a corporation",
-        "D": "Stocks have guaranteed dividend payments"
+        "A": "Stocks have more certain cash flows than bonds",
+        "B": "Bonds represent ownership in a company",
+        "C": "Stocks have more uncertain and risky cash flows than bonds",
+        "D": "Bonds do not pay interest"
       },
       "answer": "C",
-      "explanation": "Stocks represent ownership in a corporation, while bonds are debt instruments with specified payment terms.",
+      "explanation": "Stocks have more uncertain and risky cash flows compared to bonds, which have specified payments.",
       "source_section": "S18",
-      "evidence_quote": "For corporations, shares of stock represent ownership.",
+      "evidence_quote": "Thus, the cash flows from stock ownership are more uncertain and risky than cash flows from bonds.",
       "evidence_verified": true
     },
     {
       "id": 8,
-      "question": "What is a key difference between money market and capital market instruments?",
+      "question": "What is a characteristic of the capital market compared to the money market?",
       "options": {
-        "A": "Money market instruments have longer maturities",
-        "B": "Capital market instruments have lower default risk",
-        "C": "Money market instruments are less liquid",
-        "D": "Capital market instruments have longer maturities"
+        "A": "Shorter maturities",
+        "B": "Lower default risk",
+        "C": "Higher liquidity",
+        "D": "Less certain liquidity"
       },
       "answer": "D",
-      "explanation": "Capital market instruments have longer maturities compared to the short-term nature of money market instruments.",
+      "explanation": "The capital market has less certain liquidity compared to the money market.",
       "source_section": "S12",
-      "evidence_quote": "The capital market is the market for longer-term financial instruments.",
+      "evidence_quote": "The capital market is similar to the money market. However, maturities are longer, default risk varies to a greater degree from low to high, and liquidity is less certain, as is the homogeneity of the financial instruments.",
       "evidence_verified": true
     }
   ],

@@ -53,6 +53,8 @@ data/source  ->  load + clean  ->  inspect (words, tokens, sections)  ->  select
 | `llm_client.py` | Calls OpenAI, falls back to Cohere, retries once per provider |
 | `output_writer.py` | Parses and validates the JSON, checks evidence quotes, saves Markdown and JSON |
 | `quiz_player.py` | Optional: plays `output/quiz.json` in the terminal, checks answers, shows evidence and a score |
+| `pipeline.py` | The whole pipeline as one function, used by the web interface |
+| `gradio_app.py` | Optional Gradio web interface: tab 1 creates the quiz (with source inspection and context shown), tab 2 lets learners take it and get a score |
 
 ## Setup
 
@@ -71,7 +73,7 @@ Open `.env` and add at least one key.
 
 ### Required packages
 
-`openai`, `cohere`, `python-dotenv`, `requests`, `beautifulsoup4`, `pypdf` (see `requirements.txt`).
+`openai`, `cohere`, `python-dotenv`, `requests`, `beautifulsoup4`, `pypdf`, `gradio` (see `requirements.txt`).
 
 ### Required environment variables
 
@@ -92,6 +94,7 @@ python app.py --source data/other_file.pdf     # another source
 python app.py --dry-run                        # show the prompt without calling the LLM
 python app.py --context retrieval              # optional: keyword retrieval instead of direct injection
 python app.py --play                           # take the saved quiz yourself in the terminal, with a score
+python gradio_app.py                           # web interface: create the quiz and take it in the browser
 ```
 
 ## Output file location
@@ -118,8 +121,8 @@ python app.py --play                           # take the saved quiz yourself in
 - **Limitation:** see the table above. Also, the quiz only covers what the section covers: if the
   task asks about something else (for example, cryptocurrency or repurchase agreements, which the text only names), the app lists it under
   "Not covered by the source" instead of inventing questions.
-- **Next improvement:** add a Gradio interface where learners answer the quiz and get a score,
-  and a second LLM check that confirms each correct answer against its evidence quote.
+- **Next improvement:** a second LLM check that confirms each correct answer against its
+  evidence quote, and saving learners' scores so they can see their progress over time.
 
 ## Demo plan (3 to 5 minutes)
 
